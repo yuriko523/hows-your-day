@@ -1,0 +1,19 @@
+{
+  "name": "便便记录",
+  "short_name": "便便记录",
+  "description": "记录和追踪你的肠道健康",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f0f7fa",
+  "theme_color": "#0d9488",
+  "orientation": "portrait-primary",
+  "categories": ["medical", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

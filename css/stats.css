@@ -1,0 +1,327 @@
+/* ===== 统计页 ===== */
+
+.stats-page {
+  padding: 0 var(--spacing-md);
+}
+
+/* ─── 筛选栏 ─── */
+.stats-filters {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin: var(--spacing-md) 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.filter-row:last-child {
+  margin-bottom: 0;
+}
+
+.filter-label {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  min-width: 32px;
+}
+
+.filter-date-select {
+  flex: 1;
+  height: 36px;
+  padding: 0 var(--spacing-sm);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  -webkit-appearance: none;
+}
+
+.filter-btn {
+  padding: 6px 16px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.filter-btn:active {
+  background: var(--color-primary-dark);
+}
+
+/* Bristol 形态点选 */
+.bristol-chips {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.bristol-chip {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  touch-action: manipulation;
+}
+
+.bristol-chip.active {
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.bristol-chip:active {
+  transform: scale(0.9);
+}
+
+/* 疼痛范围 */
+.pain-range-group {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  flex: 1;
+}
+
+.pain-range-group input[type="number"] {
+  width: 44px;
+  height: 32px;
+  text-align: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  background: var(--color-bg);
+  -webkit-appearance: none;
+}
+
+.pain-range-group input[type="number"]::-webkit-inner-spin-button {
+  display: none;
+}
+
+.pain-range-group .range-sep {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.pain-range-slider {
+  flex: 1;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--color-border);
+  border-radius: 2px;
+  outline: none;
+}
+
+.pain-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  cursor: pointer;
+  border: 3px solid var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── 概览卡片 ─── */
+.stats-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.stat-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.stat-card .stat-number {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--color-primary);
+}
+
+.stat-card .stat-number.pain {
+  color: var(--color-accent);
+}
+
+.stat-card .stat-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-xs);
+}
+
+.stat-card .stat-sub {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+/* ─── 图表区块 ─── */
+.chart-section {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.chart-section h3 {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-md);
+}
+
+.chart-section h3 .chart-emoji {
+  margin-right: var(--spacing-xs);
+}
+
+/* ─── 条形图 ─── */
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.bar-label {
+  width: 28px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.bar-track {
+  flex: 1;
+  height: 22px;
+  background: var(--color-bg);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  min-width: 4px;
+  transition: width 400ms ease;
+}
+
+.bar-count {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  min-width: 32px;
+  text-align: left;
+}
+
+/* ─── Canvas 包装 ─── */
+.canvas-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: 200px;
+  border-radius: var(--radius-sm);
+}
+
+/* ─── 热力日历 ─── */
+.heatmap-month {
+  margin-bottom: var(--spacing-md);
+}
+
+.heatmap-month:last-child {
+  margin-bottom: 0;
+}
+
+.heatmap-month .heatmap-title {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-xs);
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.heatmap-day {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 500;
+  border-radius: 3px;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+.heatmap-day.empty {
+  background: transparent;
+}
+
+.heatmap-day.high-0 { background: var(--color-bg); }
+.heatmap-day.high-1 { background: var(--color-primary-bg); }
+.heatmap-day.high-2 { background: #99f6e4; }
+.heatmap-day.high-3 { background: #5eead4; }
+.heatmap-day.high-4 { background: #2dd4bf; }
+.heatmap-day.high-5 { background: #14b8a6; color: #fff; }
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  margin-top: var(--spacing-xs);
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+.heatmap-legend .legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+/* ─── 空状态 ─── */
+.stats-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px var(--spacing-md);
+  color: var(--color-text-muted);
+  text-align: center;
+  gap: var(--spacing-sm);
+}
+
+.stats-empty svg {
+  opacity: 0.3;
+}
